@@ -1,0 +1,6 @@
+{
+  "name": "Studio Kreisley Sobrancelhas",
+  "description": "Clínica de estética em Maracanaú, CE",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
